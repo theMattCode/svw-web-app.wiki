@@ -1,7 +1,3 @@
-<ol>
-  <li>ADRs
-    <ol>
-      <li>Auth</li>
-    </ol>
-  </li>
-</ol>
+1. [ADRs](architecture-decision)
+   1. [Auth](authentication)
+1. [Backend](backend)
