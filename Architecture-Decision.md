@@ -8,3 +8,5 @@ TODO:
 * App-Folder
 * Markdown
 * Cloudinary
+* Database
+* DB Migrations/ORM
